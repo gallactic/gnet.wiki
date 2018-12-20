@@ -9,7 +9,7 @@
 
       Built-in smart contract compilation, linking, deployment.
 
-      Having interaction with blockchain(Gallactic) directly via linux terminal.
+      Having interaction with blockchain(Gallactic) directly via terminal.
 
       Automated contract testing with Mocha and Chai.
 
